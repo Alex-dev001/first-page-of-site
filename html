@@ -1,53 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MLBB Basics</title>
-    <link rel="stylesheet" href="app.css" />
-  </head>
-  <body>
-    <div class="page-frame">
-      <div class="browser-window">
-        <header class="browser-header">
-          <div class="brand">MLBB BASICS</div>
-          <nav class="nav">
-            <a href="#">Home</a>
-            <a href="#">Game Basics</a>
-            <a href="#">Heroes &amp; Roles</a>
-            <a href="#">Map &amp; Lanes</a>
-            <a href="#">Items &amp; Skills</a>
-            <a href="#">Objectives</a>
-            <a href="#">Tips</a>
-          </nav>
-        </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Legends: Bang Bang — Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Intro:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="page-frame">
+    <div class="browser-window">
+      <header class="browser-header">
+        <div class="brand">MLBB BASICS</div>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#game-basics">Game Basics</a>
+          <a href="heroes.html">Heroes &amp; Roles</a>
+          <a href="#map">Map &amp; Lanes</a>
+          <a href="items.html">Items &amp; Skills</a>
+          <a href="objectives.html">Objectives</a>
+          <a href="tips.html">Tips</a>
+        </nav>
+      </header>
 
-        <main class="hero">
-          <div class="hero-background"></div>
-          <section class="card-grid" aria-label="Guide topics">
-            <article class="card card-top-left">
-              <h2>Game Basics</h2>
-              <p>Learn how a match unfolds, earn gold and experience, and work with your team to destroy the enemy base.</p>
-            </article>
-            <article class="card card-top-right">
-              <h2>Heroes &amp; Roles</h2>
-              <p>Explore Tank, Fighter, Assassin, Mage, Marksman and Support heroes, and find the role that suits your play style.</p>
-            </article>
-            <article class="card card-bottom-left">
-              <h2>Map &amp; Lanes</h2>
-              <p>Get familiar with the three lanes, jungle paths and team bases, and learn where to go during each stage of the game.</p>
-            </article>
-            <article class="card card-bottom-right">
-              <h2>Items &amp; Skills</h2>
-              <p>Choose items to strengthen your hero, upgrade abilities as you level up, and adapt your build to the match.</p>
-            </article>
-          </section>
-          <div class="hero-copy">
-            <h1>Mobile Legends: Bang Bang</h1>
-            <p>A simple guide to the game's basic mechanics</p>
-          </div>
-        </main>
-      </div>
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-background" aria-hidden="true"></div>
+
+        <div class="hero-info">
+          <h1>Mobile Legends: Bang Bang</h1>
+          <p>Everything a beginner needs to understand heroes, lanes, items, and match objectives.</p>
+        </div>
+
+        <div class="card-grid" aria-label="Guide topics">
+          <a href="#game-basics" class="card card-top-left">
+            <h2>Game Basics</h2>
+            <p>Learn how 5v5 matches work, how teams push lanes, and how to destroy the enemy base.</p>
+          </a>
+
+          <a href="heroes.html" class="card card-top-right">
+            <h2>Heroes &amp; Roles</h2>
+            <p>Understand Tanks, Fighters, Assassins, Mages, Marksmen, and Supports in every lineup.</p>
+          </a>
+
+          <a href="#map" class="card card-bottom-left">
+            <h2>Map &amp; Lanes</h2>
+            <p>Explore Gold Lane, EXP Lane, Mid Lane, Roam, and Jungle routes across the Land of Dawn.</p>
+          </a>
+
+          <a href="items.html" class="card card-bottom-right">
+            <h2>Items &amp; Skills</h2>
+            <p>Build the right equipment, choose battle spells, and upgrade emblems for your playstyle.</p>
+          </a>
+        </div>
+      </section>
     </div>
-  </body>
+
+    <main>
+      <section id="game-basics" class="content-section" aria-label="Game Basics">
+        <div class="section-container">
+          <h2>Game Basics</h2>
+          <p>
+            Mobile Legends: Bang Bang is a multiplayer online battle arena (MOBA) game where two teams of five players compete to destroy the enemy's base while defending their own. Each player controls a hero with unique abilities and roles, working together to achieve <b>victory</b>.
+          </p>
+          <p>
+            The game is played on a map with three lanes, a jungle area, and two bases. Players earn gold and experience by defeating enemy heroes, minions, and neutral monsters, allowing them to level up and purchase items to enhance their hero's power.
+          </p>
+          <p>
+            <b>Communication and teamwork</b> are key to success in Mobile Legends: Bang Bang. Players must coordinate their strategies, make quick decisions, and adapt to the evolving battlefield to secure victory for their team.
+          </p>
+
+<div class="game-basics_image"> </div>
+
+          <div class="basics-flex">
+            <article class="basics-card">
+              <h3>5v5 Match Format</h3>
+              <p>Two teams of five players battle in real time until one team breaks through the enemy defenses and destroys the Base.</p>
+            </article>
+
+            <article class="basics-card">
+              <h3>Gold &amp; Experience</h3>
+              <p>Clear minion waves, defeat jungle creeps, and secure takedowns to level up skills and buy stronger equipment.</p>
+            </article>
+
+            <article class="basics-card">
+              <h3>Turrets &amp; Waves</h3>
+              <p>Escort allied minions to tank turret shots while pushing each lane closer to the enemy base.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="map" class="content-section" aria-label="Map &amp; Lanes">
+        <div class="section-container">
+          <h2>Map &amp; Lanes</h2>
+          <p>
+           The map consists of three main lanes, and each one plays a specific role.
+          </p>
+          <p>
+      EXP Lane. The last siege minion in a wave grants extra experience. This gives an advantage to unlock the Ultimate earlier and win the objective.
+          </p>
+          <p>
+            Mid Lane. Its feature is that, unlike the other lanes, it has no siege minion. Heroes on this lane should clear minion waves fast and rotate to other lanes.
+          </p>
+          <p>
+Gold Lane. As the name suggests, the last siege minion grants extra gold, so heroes on this lane farm items faster and reach the late game with a full build. However, this lane usually faces ganks very often.
+          </p>
+        </div>
+
+      </section>
+    </main>
+  </div>
+</body>
 </html>
